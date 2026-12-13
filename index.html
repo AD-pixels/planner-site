@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Study Planner</h1>
+    <form id="task-form">
+      <label for="task-input">New study task</label>
+      <div class="form-controls">
+        <input id="task-input" name="task" type="text" required>
+        <button type="submit">Add task</button>
+      </div>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <ul id="task-list" aria-label="Study tasks"></ul>
+  </main>
+</body>
+</html>
